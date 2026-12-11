@@ -2,11 +2,20 @@
 
 Manifiesto de fuentes de la compilación personal del 10 de diciembre de 2026 para `vili`. La base y los siete proyectos modificados están fijados por SHA. La isla dinámica de esta versión pertenece a SystemUI.
 
-## Estado de publicación
+## Descargar las fuentes
 
-Manifiesto preparado localmente. La sincronización pública requiere que la organización publique los siete commits en la rama `vili-17` de sus respectivos forks. La receta privada etiquetada sigue siendo el método verificado de restauración.
+Desde un directorio vacío, con Android Repo instalado:
 
-| Ruta en Android | Proyecto de origen | Revisión pública prevista |
+```bash
+repo init -u https://github.com/hitomatito-vili/android_manifest.git -b main
+repo sync -c -j4
+```
+
+## Proyectos modificados
+
+Los siete forks publican sus cambios en la rama `vili-17`. El manifiesto selecciona las revisiones de la tabla.
+
+| Ruta en Android | Proyecto de origen | Revisión publicada |
 |---|---|---|
 | `device/xiaomi/sm8350-common` | `AOSP-for-vili/android_device_xiaomi_sm8350-common` | `fba7a83233229f1703f6c76ab0012b9f636b4f15` |
 | `frameworks/base` | `DerpFest-AOSP/android_frameworks_base` | `4da338d2ad3267f6e762ceb967c3a96939a87fd6` |
